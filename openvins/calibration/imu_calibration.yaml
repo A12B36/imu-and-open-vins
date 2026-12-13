@@ -1,0 +1,19 @@
+sensor: LSM6DSOX
+sample_rate_hz: 100
+
+gyro_bias:
+  units: rad/s
+  x: -0.00218638
+  y: -0.01538163
+  z: -0.00795883
+
+accelerometer_bias:
+  units: m/s^2
+  x: 0.0
+  y: 0.0
+  z: 0.0
+  status: not_calibrated
+
+gyro_bias_status: measured_stationary_initial_estimate
+accelerometer_status: not_calibrated
+temperature_compensation: not_calibrated
